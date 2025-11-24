@@ -2,7 +2,7 @@
 
 ## 📚 Sobre o Projeto
 
-Este diretório armazena as atividades e exercícios da disciplina de **Algoritmos e Lógica de Programação** do **1º Semestre** (`DesignProfissional_A1`). O conteúdo foca no desenvolvimento do raciocínio lógico, na implementação de estruturas sequenciais e na familiarização com ferramentas de desenvolvimento na Linguagem C.
+Este diretório armazena as atividades e exercícios da disciplina de **Algoritmos e Lógica de Programação** do **1º Semestre**. O conteúdo foca no desenvolvimento do raciocínio lógico, na implementação de estruturas sequenciais e na familiarização com ferramentas de desenvolvimento na Linguagem C.
 
 ## 🛠️ Tecnologias e Ferramentas
 
